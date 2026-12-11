@@ -1,0 +1,18 @@
+Cursed King - Fabric 1.21.1 update (v1.1.0)
+
+Changes:
+- B opens Malevolent Shrine and B again closes it.
+- Domain drains 3 cursed energy per tick while active. Normal transformation regeneration is 1 energy/tick, so net drain is 2/tick. At full energy, after paying the 600 activation cost, the domain lasts about 10 seconds once the shell is built.
+- Domain shell blocks (black concrete placed by the domain) are protected from Fuga and other area wipe jobs.
+- R sends a straight-line Dismantle slash lane in the direction you face.
+- Shift+R rotates the slash lane 90 degrees horizontally.
+- G uses Cleave. Shift+G launches Dismantle and Cleave together.
+
+Replace these files in your GitHub repository:
+- src/main/java/com/example/cursedking/Abilities.java
+- src/main/java/com/example/cursedking/CursedKingClient.java
+- src/main/java/com/example/cursedking/WipeJob.java
+Also update build.gradle and gradle.properties from this project if desired.
+
+Then commit changes and let GitHub Actions build. The source has not been compiled in this environment; if GitHub Actions reports an error, share the log.
+\n\nVersion 1.2.0: Hold R and G together for a continuous Dismantle + Cleave barrage. Releasing either key stops it. The combo drains 18 cursed energy per tick and emits both attacks every 4 ticks.\n
