@@ -26,11 +26,12 @@ jobs:
           gradle-version: '8.10.2'
 
       - name: Build Mod
+        working-directory: ./cursed-king-mod
         run: gradle build --no-daemon
 
       - name: Upload JAR
         uses: actions/upload-artifact@v4
         with:
           name: cursed-king-mod
-          path: build/libs/*.jar
+          path: cursed-king-mod/build/libs/*.jar
           if-no-files-found: error
